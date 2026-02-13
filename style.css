@@ -4,6 +4,13 @@
     background-color: bisque;
     padding: 20px;
     justify-content: center;
+    height: 358px;
+    align-items: center;
+    /* flex-direction: column; */
+     /* flex direction column dile row borabor content na bose colum bora bor bosbe  */
+    /* align-items center korar jorno height ta ke barano hoyse */
+     flex-wrap:;
+     /* flex wrap korle sobgule content dhoronor chasta korbe  */
 }
 .child{
     font-size: 20px;
