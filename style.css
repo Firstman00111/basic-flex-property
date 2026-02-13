@@ -1,0 +1,17 @@
+.parent{
+    display: flex;
+    gap: 20px;
+    background-color: bisque;
+    padding: 20px;
+    justify-content: center;
+}
+.child{
+    font-size: 20px;
+    background-color: aquamarine;
+    /* background: aquamarine; */
+    padding: 20px;
+     border-right: 5px solid black;
+     border-top: 5px solid red;
+     border-left: 5px solid green;
+     border-bottom: 5px solid yellow;
+}
